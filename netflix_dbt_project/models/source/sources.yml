@@ -1,0 +1,11 @@
+sources:
+  - name: source
+    database: netflix
+    schema: source
+    tables:
+      - name: dim_customer
+      - name: dim_product
+      - name: dim_date
+      - name: dim_store
+      - name: fact_sales
+      - name: fact_returns

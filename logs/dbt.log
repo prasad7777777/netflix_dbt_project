@@ -1,0 +1,55 @@
+[0m16:25:45.820177 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000226EAE20B30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000226EC268BF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000226EC23E3F0>]}
+
+
+============================== 16:25:46.045124 | 233e180b-c99a-4bd6-86af-380a982c4302 ==============================
+[0m16:25:46.045124 [info ] [MainThread]: Running with dbt=1.11.11
+[0m16:25:46.046123 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Prasad\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt init', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m16:26:13.510042 [debug] [MainThread]: Starter project path: D:\Netflixdbtproject\.venv\Lib\site-packages\dbt\include\starter_project
+[0m16:26:13.876257 [info ] [MainThread]: 
+Your new dbt project "netflix_dbt_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m16:26:13.877270 [info ] [MainThread]: Setting up your profile.
+[0m16:26:30.998062 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m16:26:30.999064 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m16:26:31.000063 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m16:33:24.349351 [info ] [MainThread]: Profile netflix_dbt_project written to C:\Users\Prasad\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m16:33:24.352357 [debug] [MainThread]: Command `dbt init` succeeded at 16:33:24.352357 after 458.80 seconds
+[0m16:33:24.353353 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000226EE0FF770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000226ED743410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000226EFDFE0F0>]}
+[0m16:33:24.353353 [debug] [MainThread]: Flushing usage events
+[0m16:33:27.227056 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:35:30.102094 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000287A4FF4BF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000287A17D6D50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000287A2564A10>]}
+
+
+============================== 16:35:30.108095 | 3699b68c-fbb8-4b1d-b83c-06f1af1911fa ==============================
+[0m16:35:30.108095 [info ] [MainThread]: Running with dbt=1.11.11
+[0m16:35:30.109095 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Prasad\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m16:35:30.289589 [info ] [MainThread]: dbt version: 1.11.11
+[0m16:35:30.290593 [info ] [MainThread]: python version: 3.12.13
+[0m16:35:30.291592 [info ] [MainThread]: python path: D:\Netflixdbtproject\.venv\Scripts\python.exe
+[0m16:35:30.292559 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m16:35:30.907355 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m16:35:30.907355 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m16:35:30.908354 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m16:35:31.005353 [info ] [MainThread]: Using profiles dir at C:\Users\Prasad\.dbt
+[0m16:35:31.006353 [info ] [MainThread]: Using profiles.yml file at C:\Users\Prasad\.dbt\profiles.yml
+[0m16:35:31.007358 [info ] [MainThread]: Using dbt_project.yml file at D:\Netflixdbtproject\dbt_project.yml
+[0m16:35:31.008369 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m16:35:31.009366 [debug] [MainThread]: Command `dbt debug` failed at 16:35:31.009366 after 1.16 seconds
+[0m16:35:31.010354 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000287A53F6450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000287A78D1370>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000287A6EF6900>]}
+[0m16:35:31.010354 [debug] [MainThread]: Flushing usage events
+[0m16:35:32.101476 [debug] [MainThread]: An error was encountered while trying to flush usage events

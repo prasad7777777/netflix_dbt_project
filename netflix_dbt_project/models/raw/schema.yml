@@ -1,0 +1,49 @@
+version: 2
+
+models:
+
+  - name: raw_customer
+    description: "This model contains the raw data from the source."
+    columns:
+        - name: customer_sk
+          tests:
+            - not_null
+
+        - name: signup_date
+          tests:
+            - not_null
+
+  - name: raw_date
+    description: "This model contains the raw date data from the source."
+    columns:
+        - name: date_sk
+          tests:
+            - not_null
+
+  - name: raw_product
+    description: "This model contains the raw product data from the source."
+    columns:
+        - name: product_sk
+          tests:
+            - not_null
+
+  - name: raw_store
+    description: "This model contains the raw store data from the source."
+    columns:
+        - name: store_sk
+          tests:
+            - not_null
+
+  - name: raw_returns
+    description: "This model contains the raw returns data from the source."
+    columns:
+        - name: sales_id
+          tests:
+            - not_null
+
+  - name: raw_sales
+    description: "This model contains the raw sales data from the source."
+    columns:
+        - name: sales_id
+          tests:
+            - not_null
